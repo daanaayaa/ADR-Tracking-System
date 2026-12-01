@@ -63,8 +63,8 @@ export default function Login({ onLogin }) {
 
           {/* Footer */}
           <div style={s.leftFooter}>
-            v2.0 · ADR-T System<br />
-            ข้อมูลผู้ป่วยเป็นความลับตาม พ.ร.บ. สุขภาพแห่งชาติ
+            v2.0 · ADR-T System (Login: pharmacist Pass :54321) <br />
+            ข้อมูลเป็นเพียงข้อมูลจำลองสำหรับ demo เท่านั้น 
           </div>
         </div>
       </div>
